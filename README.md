@@ -115,6 +115,7 @@ Dictionaries, apps, graded readers, HSK materials, and other resources for learn
 - [HanziDrill](https://hanzidrill.com) - HSK 3.0 practice tests, word lists, stroke-order practice, and printable worksheets. (freemium)
 - [hskhsk.com](https://hskhsk.com) - HSK word lists, graphs, and study tools for current and earlier syllabus versions. (free)
 - [Coursera HSK specialization](https://www.coursera.org/specializations/hsk-learn-chinese) - Peking University course series that follows the HSK sequence, available to audit or with paid certificates. (freemium)
+- [HSK 3.0 Prep](https://hsk3prep.com) - HSK 3.0 vocabulary flashcards, quizzes, and printable word lists based on the 2025 syllabus, with HSK 1-2 free. (freemium)
 
 ## Pronunciation and Tones
 
