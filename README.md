@@ -38,6 +38,7 @@ Dictionaries, apps, graded readers, HSK materials, and other resources for learn
 - [Written Chinese Dictionary](https://dictionary.writtenchinese.com) - Searchable dictionary with pinyin, example sentences, stroke order, and character breakdowns. (freemium)
 - [Dong Chinese](https://www.dong-chinese.com) - Character and word explorer with component trees, etymology, frequency, and example words. (freemium)
 - [Purple Culture Dictionary](https://www.purpleculture.net/chinese-english-dictionary/) - Online Chinese-English dictionary with audio, sample sentences, and stroke-order animation. (free)
+- [ChineseKit](https://chinesekit.net/) - Web Chinese-English dictionary with animated stroke order, character decomposition, radical families, and HSK 1–9 vocabulary lists. (free)
 
 ## Apps
 
