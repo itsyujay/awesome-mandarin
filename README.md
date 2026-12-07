@@ -77,6 +77,7 @@ Dictionaries, apps, graded readers, HSK materials, and other resources for learn
 - [Chinese Breeze](https://www.chinesebreeze.net) - Long-running graded reader series from Peking University Press, with audio, for beginner and intermediate learners. (paid)
 - [Imagin8 Press](https://imagin8press.com) - Graded adaptations of Journey to the West and other classics, with pinyin and English support. (paid)
 - [Chinese Reading Practice](https://chinesereadingpractice.com) - Free annotated readings, from simple stories to selected news and essays. (free)
+- [One Page Chinese](https://onepagechinese.com) - 604 illustrated Chinese graded readers across 10 levels (15 complete free readers), with toggleable pinyin, tap-to-define word glosses, 12-language translations, and native audio. (freemium)
 - [LingQ](https://www.lingq.com) - Import-and-read platform with a Mandarin library, tap definitions, and spaced vocabulary review. (freemium)
 
 ## Podcasts and Audio
