@@ -33,7 +33,7 @@ Dictionaries, apps, graded readers, HSK materials, and other resources for learn
 - [Revised Mandarin Chinese Dictionary](https://dict.revised.moe.edu.tw) - Official revised Guoyu dictionary maintained by Taiwan's Ministry of Education. (free)
 - [YellowBridge](https://www.yellowbridge.com) - Web dictionary with character etymology, radical breakdowns, and word-relationship charts. (free)
 - [Outlier Dictionary](https://www.outlier-linguistics.com) - Expert character dictionary focused on form, phonetics, and historically accurate component explanations. (paid)
-- [Hanping](https://hanpingchinese.com) - Android Chinese dictionary with handwriting input, audio, and optional professional dictionary packs. (freemium)
+- [Hanping](https://hanpingchinese.com) - Offline Chinese dictionary app for Android and iOS with handwriting input, audio, FSRS flashcards, and optional paid add-ons such as an image reader and extra dictionaries. (freemium)
 - [Trainchinese](https://www.trainchinese.com) - Dictionary and flashcard app with native-speaker audio and handwriting practice. (freemium)
 - [Written Chinese Dictionary](https://dictionary.writtenchinese.com) - Searchable dictionary with pinyin, example sentences, stroke order, and character breakdowns. (freemium)
 - [Dong Chinese](https://www.dong-chinese.com) - Character and word explorer with component trees, etymology, frequency, and example words. (freemium)
