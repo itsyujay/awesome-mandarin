@@ -161,6 +161,7 @@ Dictionaries, apps, graded readers, HSK materials, and other resources for learn
 ## Open Datasets and APIs
 
 - [CC-CEDICT](https://www.mdbg.net/chinese/dictionary?page=cc-cedict) - The standard open Chinese-English dictionary file used by Pleco, MDBG, Anki add-ons, and many other tools. (free)
+- [Chinese–English Cultivation, Xianxia and Wuxia Web Novel Glossary](https://github.com/novelsail/chinese-webnovel-glossary) - Open dataset of 663 Chinese web novel terms with characters, tone-marked pinyin and a short English meaning, in JSON and CSV under the MIT license. (free)
 - [HSK 3.0 Vocabulary](https://github.com/itsyujay/hsk3-vocabulary) - Open dataset of the HSK 3.0 (2025 syllabus) word lists, released under CC BY 4.0. (free)
 - [HanziDrill MCP](https://hanzidrill.com/mcp) - Free, read-only HSK 3.0 data for MCP clients, also available at [mcp.hanzidrill.com](https://mcp.hanzidrill.com). (free)
 - [complete-hsk-vocabulary](https://github.com/drkameleon/complete-hsk-vocabulary) - Machine-readable HSK 2.0 and 3.0 vocabulary lists in JSON. (free)
