@@ -164,6 +164,7 @@ Dictionaries, apps, graded readers, HSK materials, and other resources for learn
 - [HSK 3.0 Vocabulary](https://github.com/itsyujay/hsk3-vocabulary) - Open dataset of the HSK 3.0 (2025 syllabus) word lists, released under CC BY 4.0. (free)
 - [HanziDrill MCP](https://hanzidrill.com/mcp) - Free, read-only HSK 3.0 data for MCP clients, also available at [mcp.hanzidrill.com](https://mcp.hanzidrill.com). (free)
 - [complete-hsk-vocabulary](https://github.com/drkameleon/complete-hsk-vocabulary) - Machine-readable HSK 2.0 and 3.0 vocabulary lists in JSON. (free)
+- [hsk-3.0-wordlist](https://github.com/fxbin/hsk-3.0-wordlist) - CSV and JSON dataset for the HSK 3.0 (2025) 10,896-word syllabus with 3,088 characters and an HSK 2.0 to 3.0 diff matrix. (free)
 - [Hanzi Writer data](https://github.com/chanind/hanzi-writer-data) - Stroke-order data powering Hanzi Writer, derived from Make Me a Hanzi. (free)
 - [Jieba](https://github.com/fxsjy/jieba) - Widely used open-source Chinese word-segmentation library. (free)
 - [Jun Da character frequency](https://lingua.mtsu.edu/chinese-computing/statistics/) - Classical character-frequency lists compiled from large Chinese corpora. (free)
