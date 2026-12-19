@@ -114,6 +114,7 @@ Dictionaries, apps, graded readers, HSK materials, and other resources for learn
 - [TOCFL](https://tocfl.edu.tw) - Official Test of Chinese as a Foreign Language site for the Taiwan Mandarin proficiency exam. (free)
 - [HanziDrill](https://hanzidrill.com) - HSK 3.0 practice tests, word lists, stroke-order practice, and printable worksheets. (freemium)
 - [hskhsk.com](https://hskhsk.com) - HSK word lists, graphs, and study tools for current and earlier syllabus versions. (free)
+- [HanziDock](https://hanzidock.com) - Browser-based HSK 2.0 to 3.0 vocabulary diff workbench, stroke-order tracing, 214 Kangxi radicals, and printable A4/Letter Tianzige worksheets. (freemium)
 - [Coursera HSK specialization](https://www.coursera.org/specializations/hsk-learn-chinese) - Peking University course series that follows the HSK sequence, available to audit or with paid certificates. (freemium)
 
 ## Pronunciation and Tones
