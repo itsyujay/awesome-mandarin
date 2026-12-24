@@ -54,6 +54,7 @@ Dictionaries, apps, graded readers, HSK materials, and other resources for learn
 - [Clozemaster](https://www.clozemaster.com) - Sentence-gap practice in Mandarin, useful once you already have a starter vocabulary. (freemium)
 - [Glossika](https://glossika.com) - Mass-sentence audio training for spoken Mandarin, including pronunciation drills. (paid)
 - [Ninchanese](https://ninchanese.com) - Game-style Mandarin course covering vocabulary, characters, and HSK-style practice. (freemium)
+- [Ready Chinese](https://readychinese.com) - Browser-based Mandarin study platform with interactive games, a 4-tone pinyin audio chart, graded stories, HSK vocabulary tools, and printable stroke-order sheets requiring no login. (free)
 
 ## Characters and Stroke Order
 
