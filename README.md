@@ -78,6 +78,7 @@ Dictionaries, apps, graded readers, HSK materials, and other resources for learn
 - [Imagin8 Press](https://imagin8press.com) - Graded adaptations of Journey to the West and other classics, with pinyin and English support. (paid)
 - [Chinese Reading Practice](https://chinesereadingpractice.com) - Free annotated readings, from simple stories to selected news and essays. (free)
 - [LingQ](https://www.lingq.com) - Import-and-read platform with a Mandarin library, tap definitions, and spaced vocabulary review. (freemium)
+- [HSK Read](https://hskread.com/articles) - Short graded stories and articles written for each HSK level, with optional pinyin, audio, and comprehension questions. (freemium)
 
 ## Podcasts and Audio
 
