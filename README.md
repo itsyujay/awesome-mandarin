@@ -65,6 +65,7 @@ Dictionaries, apps, graded readers, HSK materials, and other resources for learn
 - [Make Me a Hanzi](https://github.com/skishore/makemeahanzi) - Open dataset of character graphics, stroke data, and dictionary fields used by many writing tools. (free)
 - [Chinese Etymology](https://hanziyuan.net) - Historical character forms compiled by Richard Sears, from oracle-bone and bronze inscriptions to regular script. (free)
 - [Zi.tools](https://zi.tools) - Character explorer for phonetic series, components, and related words, useful for seeing how characters group together. (free)
+- [Hanzible](https://hanzible.com/atlas/characters) - Visual Chinese character atlas with illustrations, component breakdowns, animated stroke order, and example words for 3,088 characters. (free)
 - [AnimCJK](https://github.com/parsimonhi/animCJK) - Open SVG animations of Chinese, Japanese, and Korean character stroke order. (free)
 
 ## Graded Readers
