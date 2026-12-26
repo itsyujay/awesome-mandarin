@@ -66,6 +66,7 @@ Dictionaries, apps, graded readers, HSK materials, and other resources for learn
 - [Chinese Etymology](https://hanziyuan.net) - Historical character forms compiled by Richard Sears, from oracle-bone and bronze inscriptions to regular script. (free)
 - [Zi.tools](https://zi.tools) - Character explorer for phonetic series, components, and related words, useful for seeing how characters group together. (free)
 - [AnimCJK](https://github.com/parsimonhi/animCJK) - Open SVG animations of Chinese, Japanese, and Korean character stroke order. (free)
+- [HanziSheet](https://hanzisheet.com) - Browser-based Chinese character writing worksheet generator with stroke-order guides, Tianzige/Mizige grids, and printable HSK PDF export. (free)
 
 ## Graded Readers
 
